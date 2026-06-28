@@ -1,1 +1,2 @@
-# fightclub
+# fightclub ブログ
+初期セットアップファイルです。posts/ に記事を追加してください。
